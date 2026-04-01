@@ -3,8 +3,8 @@
   command = "npm run build"
 
 [[redirects]]
-  from = "/order-a/*"
-  to = "/order-a"
+  from = "/american-food-order-online-pickup/*"
+  to = "/american-food-order-online-pickup"
   status = 200
   force = true
 

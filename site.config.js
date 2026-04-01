@@ -3,10 +3,10 @@ export default {
 
   orderPages: [
     {
-      url: "/order-a",
-      channel: "zuppler",
-      restaurantPermalink: "pizzeriaaroma",
-      restaurantID: 558,
+      url: "/american-food-order-online-pickup",
+      channel: "e0b0933dzty",
+      restaurantPermalink: "d6e008dc",
+      restaurantID: 32771,
       isPortal: false,
     }
   ]
